@@ -1715,6 +1715,70 @@
     ],
     "TD Power Systems Ltd": [
       {
+        "quarter": "Q2FY27",
+        "hasNumericGuidance": true,
+        "tone": "Strongly Bullish",
+        "toneColor": "#059669",
+        "metrics": [
+          {
+            "label": "Q2 Consolidated Revenue",
+            "value": "₹841.3 Cr",
+            "change": "+85.9% YoY",
+            "positive": 1,
+            "valueNum": 841.3,
+            "yoyPct": 85.9
+          },
+          {
+            "label": "H1 Consolidated Total Income",
+            "value": "₹1,486 Cr",
+            "change": "+78% YoY",
+            "positive": 1,
+            "valueNum": 1486,
+            "yoyPct": 78
+          },
+          {
+            "label": "H1 Consolidated PAT",
+            "value": "₹209.6 Cr",
+            "change": "+89% YoY",
+            "positive": 1,
+            "valueNum": 209.6,
+            "yoyPct": 89
+          },
+          {
+            "label": "Q2 Order Inflow",
+            "value": "₹824 Cr",
+            "change": "+70% YoY",
+            "positive": 1,
+            "valueNum": 824,
+            "yoyPct": 70
+          }
+        ],
+        "fyPerformance": [
+          "H1 standalone total income rose 91% to ₹1,455 Cr.",
+          "H1 standalone EBITDA margin was 20.02%, including other income and excluding exceptional and treasury income."
+        ],
+        "highlights": [
+          "Manufacturing order book was about ₹2,319 Cr.",
+          "Direct and deemed exports represented 92% of H1 order inflow."
+        ],
+        "guidance": [
+          {
+            "metric": "FY27 Revenue",
+            "value": "₹2,900–3,000 Cr"
+          },
+          {
+            "metric": "FY28 Revenue",
+            "value": "₹3,400–3,500 Cr initial range"
+          }
+        ],
+        "asOf": "Nov 2026",
+        "whatChanged": "TD Power raised FY27 revenue guidance from around ₹2,600 Cr to ₹2,900–3,000 Cr and gave an initial FY28 range of ₹3,400–3,500 Cr.",
+        "risks": [
+          "Managing capacity and delivery schedules is critical as order intake rises.",
+          "Start-up costs for new facilities could weigh on margins before utilisation improves."
+        ]
+      },
+      {
         "quarter": "Q1FY27",
         "hasNumericGuidance": true,
         "tone": "Bullish",

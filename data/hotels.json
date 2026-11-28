@@ -247,6 +247,45 @@
     ],
     "EIH Ltd": [
       {
+        "quarter": "Q2FY27",
+        "hasNumericGuidance": false,
+        "tone": "Bullish",
+        "toneColor": "#059669",
+        "metrics": [
+          {
+            "label": "Revenue from Operations",
+            "value": "₹694.19 Cr",
+            "change": "+16.1% YoY",
+            "positive": 1,
+            "valueNum": 694.19,
+            "yoyPct": 16.1
+          },
+          {
+            "label": "Domestic RevPAR Growth",
+            "value": "18.3%",
+            "change": "YoY across owned and managed hotels",
+            "positive": 1,
+            "valueNum": 18.3,
+            "yoyPct": null
+          }
+        ],
+        "fyPerformance": [
+          "Overall domestic occupancy eased to 71% from 72%; occupancy on available inventory was 74%.",
+          "Owned-hotel RevPAR rose 22%, and Q2 RevPAR increased 20.9% at Oberoi and 14.8% at Trident."
+        ],
+        "highlights": [
+          "Delhi NCR benefited from BRICS-related room rates in September.",
+          "Cash reserves exceeded ₹1,100 Cr."
+        ],
+        "outlook": "Management is focused on room rates and completing renovations while using its cash reserves to support upcoming projects.",
+        "asOf": "Nov 2026",
+        "whatChanged": "Higher room rates drove a 16% increase in consolidated revenue and 19% EBITDA growth even as Mumbai renovations reduced available rooms.",
+        "risks": [
+          "Renovations at Mumbai properties temporarily remove saleable rooms.",
+          "Event-led rates can make quarterly RevPAR growth uneven."
+        ]
+      },
+      {
         "quarter": "Q1FY27",
         "hasNumericGuidance": true,
         "tone": "Bullish",
@@ -1662,6 +1701,62 @@
     ],
     "Apeejay Surrendra Park Hotels Ltd": [
       {
+        "quarter": "Q2FY27",
+        "hasNumericGuidance": true,
+        "tone": "Constructive",
+        "toneColor": "#D97706",
+        "metrics": [
+          {
+            "label": "Operating Revenue",
+            "value": "₹180 Cr",
+            "change": "+7% YoY",
+            "positive": 1,
+            "valueNum": 180,
+            "yoyPct": 7
+          },
+          {
+            "label": "Operating EBITDA",
+            "value": "~₹54 Cr",
+            "change": "+11% YoY",
+            "positive": 1,
+            "valueNum": 54,
+            "yoyPct": 11
+          },
+          {
+            "label": "PAT",
+            "value": "~₹15 Cr",
+            "change": "vs ~₹16 Cr in Q2FY26",
+            "positive": -1,
+            "valueNum": 15,
+            "yoyPct": null
+          }
+        ],
+        "fyPerformance": [
+          "Operating EBITDA margin improved about 100 bps to 30.27%.",
+          "H1 operating revenue grew 7% to ₹347 Cr and operating EBITDA exceeded ₹100 Cr."
+        ],
+        "highlights": [
+          "Owned hotels had 93% occupancy in H1.",
+          "Flurys reached 112 outlets and plans to enter more cities."
+        ],
+        "guidance": [
+          {
+            "metric": "FY27 Flurys Revenue",
+            "value": "Around ₹100 Cr or more"
+          },
+          {
+            "metric": "FY31 Portfolio",
+            "value": "100 hotels and 7,500 keys, with a larger share of managed properties"
+          }
+        ],
+        "asOf": "Nov 2026",
+        "whatChanged": "Operating margins improved, but PAT fell as depreciation and interest rose, while the company outlined a larger asset-light expansion plan.",
+        "risks": [
+          "Interest and depreciation are absorbing part of the operating profit growth.",
+          "Project receipts and openings depend on development timelines and partner execution."
+        ]
+      },
+      {
         "quarter": "Q1FY27",
         "hasNumericGuidance": true,
         "tone": "Bullish",
@@ -1815,8 +1910,8 @@
     {
       "quarter": "Q2FY27",
       "asOf": "Nov 2026",
-      "callsCovered": 7,
-      "overview": "The seven available calls show higher room rates and revenue, supported by domestic business, events and leisure demand. IHCL raised annual growth guidance and Leela expects a stronger full year, but project timing, tax effects, travel disruption and funding requirements make individual results uneven. Apeejay and EIH await calls.",
+      "callsCovered": 9,
+      "overview": "Higher room rates supported hotel revenues, including at EIH, where Mumbai renovations reduced available rooms. Apeejay’s operating profit grew as depreciation and interest weighed on PAT. Domestic travel, events and leisure demand support growth, while funding and project schedules affect delivery.",
       "trends": [
         {
           "text": "Higher room rates and RevPAR supported revenue growth, with occupancy trends varying by portfolio and market.",
@@ -1937,6 +2032,13 @@
             "Chalet Hotels Ltd",
             "Lemon Tree Hotels Ltd",
             "Samhi Hotels Ltd"
+          ]
+        },
+        {
+          "text": "EIH’s 18.3% domestic RevPAR growth came mainly from higher rates. Apeejay’s operating margin rose to 30.27%.",
+          "companies": [
+            "EIH Ltd",
+            "Apeejay Surrendra Park Hotels Ltd"
           ]
         }
       ]

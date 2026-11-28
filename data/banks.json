@@ -1156,6 +1156,70 @@
     ],
     "Federal Bank Ltd": [
       {
+        "quarter": "Q2FY27",
+        "hasNumericGuidance": true,
+        "tone": "Bullish",
+        "toneColor": "#059669",
+        "metrics": [
+          {
+            "label": "Gross Advances",
+            "value": "₹3,01,687 Cr",
+            "change": "+21% YoY",
+            "positive": 1,
+            "valueNum": 301687,
+            "yoyPct": 21
+          },
+          {
+            "label": "NII",
+            "value": "₹3,153.4 Cr",
+            "change": "+26.38% YoY",
+            "positive": 1,
+            "valueNum": 3153.4,
+            "yoyPct": 26.38
+          },
+          {
+            "label": "Net Profit",
+            "value": "₹1,380 Cr",
+            "change": "+45.1% YoY",
+            "positive": 1,
+            "valueNum": 1380,
+            "yoyPct": 45.1
+          },
+          {
+            "label": "NIM",
+            "value": "3.32%",
+            "change": "+26 bps YoY",
+            "positive": 1,
+            "valueNum": 3.32,
+            "yoyPct": null
+          }
+        ],
+        "fyPerformance": [
+          "Deposits grew 18.6% to ₹3,42,693 Cr and CASA balances rose 22.56%.",
+          "Gross NPA fell to 1.32% and credit cost eased to 31 bps."
+        ],
+        "highlights": [
+          "Return on assets improved 10 bps sequentially to 1.32%.",
+          "Growth in higher-yielding granular loans supported advances and fee income."
+        ],
+        "guidance": [
+          {
+            "metric": "Loan Growth",
+            "value": "Mid-teens, retained"
+          },
+          {
+            "metric": "ROA Improvement",
+            "value": "3–4 bps per quarter on average over the year, with uneven quarterly progress"
+          }
+        ],
+        "asOf": "Nov 2026",
+        "whatChanged": "Gross advances crossed ₹3 lakh Cr and PAT set another record, while management retained its mid-teens loan growth guidance.",
+        "risks": [
+          "The pace of deposit-cost improvement slowed to 3 bps in Q2 from 22 bps in Q1.",
+          "Deposit competition may intensify as liquidity normalises."
+        ]
+      },
+      {
         "quarter": "Q1FY27",
         "hasNumericGuidance": true,
         "tone": "Strongly Bullish",
@@ -1988,6 +2052,61 @@
     ],
     "RBL Bank Ltd": [
       {
+        "quarter": "Q2FY27",
+        "hasNumericGuidance": false,
+        "tone": "Constructive",
+        "toneColor": "#D97706",
+        "metrics": [
+          {
+            "label": "Advances",
+            "value": "₹1,42,314 Cr",
+            "change": "+42% YoY",
+            "positive": 1,
+            "valueNum": 142314,
+            "yoyPct": 42
+          },
+          {
+            "label": "NII",
+            "value": "₹2,131 Cr",
+            "change": "+37% YoY",
+            "positive": 1,
+            "valueNum": 2131,
+            "yoyPct": 37
+          },
+          {
+            "label": "Net Profit",
+            "value": "₹482 Cr",
+            "change": "+170% YoY",
+            "positive": 1,
+            "valueNum": 482,
+            "yoyPct": 170
+          },
+          {
+            "label": "NIM",
+            "value": "4.61%",
+            "change": "+48 bps QoQ",
+            "positive": 1,
+            "valueNum": 4.61,
+            "yoyPct": null
+          }
+        ],
+        "fyPerformance": [
+          "Deposits grew 34% to ₹1,56,272 Cr, with 6% growth excluding the large FCNR deposit.",
+          "Gross NPA fell to 1.02% and specific credit cost fell to 52 bps from 62 bps in Q1."
+        ],
+        "highlights": [
+          "CASA grew 14% to ₹42,526 Cr and CET1 reached 29%.",
+          "Management expects card slippages to trend down and sees room to deploy surplus liquidity into wholesale assets."
+        ],
+        "outlook": "Management expects lower slippages and a gradual recovery in cards as surplus liquidity is put to work. It deferred a specific FY28 return-on-assets target.",
+        "asOf": "Nov 2026",
+        "whatChanged": "RBL’s NIM rose 48 bps sequentially and specific credit costs fell, while large FCNR deposits drove much of the reported balance-sheet growth.",
+        "risks": [
+          "Temporary foreign-currency balances and associated placements affect reported loan and deposit growth.",
+          "Surplus liquidity deployment and the pace of the card recovery influence returns."
+        ]
+      },
+      {
         "quarter": "Q1FY27",
         "hasNumericGuidance": true,
         "tone": "Bullish",
@@ -2593,8 +2712,8 @@
     {
       "quarter": "Q2FY27",
       "asOf": "Nov 2026",
-      "callsCovered": 10,
-      "overview": "Loan growth and profitability improved across the ten reviewed banks, supported by secured lending and better asset quality. Deposit competition, funding mix and ECL preparation remain key constraints. FCNR-linked balances lift some reported growth rates, while margin trajectories differ across lenders.",
+      "callsCovered": 12,
+      "overview": "Loan growth and asset-quality improvement supported profits. Federal retained mid-teens loan growth guidance while RBL reported higher margins and lower specific credit costs. Deposit competition, the effect of FCNR deposits and the deployment of surplus liquidity remain important in assessing underlying growth.",
       "trends": [
         {
           "text": "Banks expand secured retail, MSME or gold lending while adjusting portfolio mix.",
@@ -2738,6 +2857,13 @@
           "companies": [
             "DCB Bank Ltd",
             "IDFC First Bank Ltd"
+          ]
+        },
+        {
+          "text": "Federal retained mid-teens loan growth guidance. RBL’s deposit growth was 34%, or 6% excluding the large FCNR deposit.",
+          "companies": [
+            "Federal Bank Ltd",
+            "RBL Bank Ltd"
           ]
         }
       ]

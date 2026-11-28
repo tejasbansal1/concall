@@ -2671,6 +2671,66 @@
     ],
     "Park Mediworld Ltd": [
       {
+        "quarter": "Q2FY27",
+        "hasNumericGuidance": true,
+        "tone": "Constructive",
+        "toneColor": "#D97706",
+        "metrics": [
+          {
+            "label": "Revenue",
+            "value": "₹511 Cr",
+            "change": "+25% YoY",
+            "positive": 1,
+            "valueNum": 511,
+            "yoyPct": 25
+          },
+          {
+            "label": "Operating EBITDA",
+            "value": "₹102 Cr",
+            "change": "Q2FY27",
+            "positive": 0,
+            "valueNum": 102,
+            "yoyPct": null
+          },
+          {
+            "label": "PAT",
+            "value": "₹54.5 Cr",
+            "change": "Q2FY27",
+            "positive": 0,
+            "valueNum": 54.5,
+            "yoyPct": null
+          }
+        ],
+        "fyPerformance": [
+          "Q2 operating EBITDA margin was about 20%.",
+          "H1 revenue reached ₹987 Cr, up 22%, with operating EBITDA of ₹228 Cr."
+        ],
+        "highlights": [
+          "Park commissioned 680 beds in Panchkula and Rudrapur and expects to add another 750 in FY27.",
+          "The 14 established hospitals achieved a 26% H1 EBITDA margin."
+        ],
+        "guidance": [
+          {
+            "metric": "FY27 Revenue",
+            "value": "Around ₹2,050 Cr"
+          },
+          {
+            "metric": "FY27 EBITDA",
+            "value": "₹540–550 Cr"
+          },
+          {
+            "metric": "FY27 Capacity",
+            "value": "Around 5,040 beds by March 2027"
+          }
+        ],
+        "asOf": "Nov 2026",
+        "whatChanged": "Park now plans for about 5,040 beds by March 2027, up from its Q1 target of about 4,740, while new hospitals weigh on margins.",
+        "risks": [
+          "New hospitals are carrying start-up costs while patient volumes and occupancy build.",
+          "Higher medicine and consumables costs pressured Q2 profitability."
+        ]
+      },
+      {
         "quarter": "Q1FY27",
         "hasNumericGuidance": true,
         "tone": "Strongly Bullish",
@@ -3257,8 +3317,8 @@
     {
       "quarter": "Q2FY27",
       "asOf": "Nov 2026",
-      "callsCovered": 14,
-      "overview": "Patient volumes, clinical mix and new capacity support growth across the reviewed hospital calls. New-unit losses, commissioning delays and drug-pricing uncertainty make the margin outlook uneven, even where revenue growth remains strong.",
+      "callsCovered": 15,
+      "overview": "More beds, higher patient volumes and a richer clinical mix supported growth. Park Mediworld increased its FY27 bed target, although recently opened facilities are diluting margins during ramp-up. Commissioning timelines, consumables costs and drug-pricing uncertainty continue to affect profitability.",
       "trends": [
         {
           "text": "Hospitals are expanding capacity and clinical capability while ramping recently opened facilities.",
@@ -3426,6 +3486,12 @@
           "companies": [
             "Artemis Medicare Services Ltd",
             "Dr Agarwals Health Care Ltd"
+          ]
+        },
+        {
+          "text": "Park Mediworld expects to add 750 more beds in FY27 after commissioning 680 in Panchkula and Rudrapur.",
+          "companies": [
+            "Park Mediworld Ltd"
           ]
         }
       ]

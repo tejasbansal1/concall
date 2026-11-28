@@ -1897,6 +1897,62 @@
     ],
     "Innova Captab Ltd": [
       {
+        "quarter": "Q2FY27",
+        "hasNumericGuidance": true,
+        "tone": "Bullish",
+        "toneColor": "#059669",
+        "metrics": [
+          {
+            "label": "Revenue",
+            "value": "₹496.3 Cr",
+            "change": "+30% YoY",
+            "positive": 1,
+            "valueNum": 496.3,
+            "yoyPct": 30
+          },
+          {
+            "label": "EBITDA",
+            "value": "₹72.4 Cr",
+            "change": "+29% YoY",
+            "positive": 1,
+            "valueNum": 72.4,
+            "yoyPct": 29
+          },
+          {
+            "label": "PAT",
+            "value": "₹42.4 Cr",
+            "change": "+43% YoY",
+            "positive": 1,
+            "valueNum": 42.4,
+            "yoyPct": 43
+          }
+        ],
+        "fyPerformance": [
+          "CDMO revenue rose 30% to ₹345.2 Cr, while branded generics contributed ₹151.1 Cr.",
+          "H1 revenue rose 32.1% to ₹967.2 Cr and PAT grew 43% to ₹86.5 Cr."
+        ],
+        "highlights": [
+          "Q2 EBITDA margin was 14.6%.",
+          "Management expects new customers and greater volumes from existing customers to drive the Jammu ramp."
+        ],
+        "guidance": [
+          {
+            "metric": "Volume Growth",
+            "value": "20% in coming years, reiterated"
+          },
+          {
+            "metric": "Jammu FY27 Revenue",
+            "value": "₹450–500 Cr or more, with ₹125–150 Cr per quarter expected in H2"
+          }
+        ],
+        "asOf": "Nov 2026",
+        "whatChanged": "Jammu revenue held near ₹105 Cr after ₹107 Cr in Q1, and management expects it to reach ₹125–150 Cr per quarter in the second half.",
+        "risks": [
+          "Customer onboarding determines how quickly Jammu utilisation improves.",
+          "Cost increases can take time to pass through under customer arrangements."
+        ]
+      },
+      {
         "quarter": "Q1FY27",
         "hasNumericGuidance": true,
         "tone": "Bullish",
@@ -3858,6 +3914,53 @@
     ],
     "Fredun Pharmaceuticals Ltd": [
       {
+        "quarter": "Q2FY27",
+        "hasNumericGuidance": false,
+        "tone": "Bullish",
+        "toneColor": "#059669",
+        "metrics": [
+          {
+            "label": "Total Income",
+            "value": "₹267.64 Cr",
+            "change": "+84.21% YoY",
+            "positive": 1,
+            "valueNum": 267.64,
+            "yoyPct": 84.21
+          },
+          {
+            "label": "EBITDA",
+            "value": "₹42.6 Cr",
+            "change": "+90.74% YoY",
+            "positive": 1,
+            "valueNum": 42.6,
+            "yoyPct": 90.74
+          },
+          {
+            "label": "Net Profit",
+            "value": "₹18.83 Cr",
+            "change": "+93.44% YoY",
+            "positive": 1,
+            "valueNum": 18.83,
+            "yoyPct": 93.44
+          }
+        ],
+        "fyPerformance": [
+          "EBITDA margin rose 55 bps to 15.92%.",
+          "H1 EBITDA grew 91.67% to ₹75.38 Cr and H1 net profit grew 93.92% to ₹31.99 Cr."
+        ],
+        "highlights": [
+          "Fredun is scaling newer brands alongside its established formulations business.",
+          "Management expects product mix to drive profitability as the newer divisions mature."
+        ],
+        "outlook": "Management expects to better the prior ₹800 Cr FY27 target and sustain H1 momentum through the next two quarters. It gave no revised annual figure.",
+        "asOf": "Nov 2026",
+        "whatChanged": "After ₹495.88 Cr of H1 income, management indicated it could better the prior ₹800 Cr FY27 target without issuing a revised figure.",
+        "risks": [
+          "New divisions are growing off small bases and must scale distribution.",
+          "Quarterly margins can vary with the mix of products sold."
+        ]
+      },
+      {
         "quarter": "Q1FY27",
         "hasNumericGuidance": true,
         "tone": "Bullish",
@@ -4009,6 +4112,62 @@
       }
     ],
     "Kwality Pharmaceuticals Ltd": [
+      {
+        "quarter": "Q2FY27",
+        "hasNumericGuidance": true,
+        "tone": "Strongly Bullish",
+        "toneColor": "#059669",
+        "metrics": [
+          {
+            "label": "Revenue",
+            "value": "₹181 Cr",
+            "change": "+63% YoY",
+            "positive": 1,
+            "valueNum": 181,
+            "yoyPct": 63
+          },
+          {
+            "label": "EBITDA Margin",
+            "value": "27.5%",
+            "change": "Q2FY27",
+            "positive": 0,
+            "valueNum": 27.5,
+            "yoyPct": null
+          },
+          {
+            "label": "PAT",
+            "value": "₹29 Cr",
+            "change": "More than doubled YoY",
+            "positive": 1,
+            "valueNum": 29,
+            "yoyPct": null
+          }
+        ],
+        "fyPerformance": [
+          "Q2 revenue rose to ₹181 Cr from ₹111 Cr and H1 revenue reached ₹343 Cr.",
+          "Faster product registrations and a richer mix supported growth and profitability."
+        ],
+        "highlights": [
+          "Management described ₹720–750 Cr as achievable while using ₹720 Cr-plus as formal guidance.",
+          "Management expects the first seven bioequivalence products to start contributing in FY28."
+        ],
+        "guidance": [
+          {
+            "metric": "FY27 Revenue",
+            "value": "₹720 Cr-plus"
+          },
+          {
+            "metric": "FY27 EBITDA Margin",
+            "value": "27.5–28% expected"
+          }
+        ],
+        "asOf": "Nov 2026",
+        "whatChanged": "Management raised FY27 revenue guidance to ₹720 Cr-plus and now sees a 27.5–28% EBITDA margin.",
+        "risks": [
+          "Country-specific registrations determine the timing of commercial shipments.",
+          "Investment in hormonal products and biologics could limit margin expansion before revenue scales."
+        ]
+      },
       {
         "quarter": "Q1FY27",
         "hasNumericGuidance": true,
@@ -4175,8 +4334,8 @@
     {
       "quarter": "Q2FY27",
       "asOf": "Nov 2026",
-      "callsCovered": 18,
-      "overview": "Most reviewed companies reported growth, supported by CDMO programs, product launches and capacity investment, but shipment timing, qualification and costs made performance uneven. Piramal, Alivus and Marksans improved selected guidance; Supriya cut its margin forecast. Three companies await full transcripts.",
+      "callsCovered": 21,
+      "overview": "Most companies reported growth, supported by CDMO programmes, product launches and manufacturing investment. Innova is ramping Jammu, Kwality raised revenue guidance, and Fredun expects to beat its previous target. Qualification, shipment timing and input costs continue to affect how quickly demand translates into revenue and margins.",
       "trends": [
         {
           "text": "Revenue growth continued across many businesses, although rates and financial bases differ and individual quarters remain uneven.",
@@ -4311,6 +4470,18 @@
             "Windlas Biotech Ltd",
             "Gland Pharma Ltd",
             "Alivus Life Sciences Ltd"
+          ]
+        },
+        {
+          "text": "Innova expects its Jammu facility to contribute ₹125–150 Cr per quarter in H2.",
+          "companies": [
+            "Innova Captab Ltd"
+          ]
+        },
+        {
+          "text": "Kwality increased its FY27 revenue guide to ₹720 Cr-plus.",
+          "companies": [
+            "Kwality Pharmaceuticals Ltd"
           ]
         }
       ]

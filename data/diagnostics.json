@@ -959,6 +959,66 @@
     ],
     "Suraksha Diagnostic Ltd": [
       {
+        "quarter": "Q2FY27",
+        "hasNumericGuidance": true,
+        "tone": "Bullish",
+        "toneColor": "#059669",
+        "metrics": [
+          {
+            "label": "Total Income",
+            "value": "₹100.57 Cr",
+            "change": "+26.4% YoY",
+            "positive": 1,
+            "valueNum": 100.57,
+            "yoyPct": 26.4
+          },
+          {
+            "label": "EBITDA",
+            "value": "₹36.32 Cr",
+            "change": "+45.5% YoY",
+            "positive": 1,
+            "valueNum": 36.32,
+            "yoyPct": 45.5
+          },
+          {
+            "label": "PAT",
+            "value": "₹14.95 Cr",
+            "change": "+69% YoY",
+            "positive": 1,
+            "valueNum": 14.95,
+            "yoyPct": 69
+          },
+          {
+            "label": "EBITDA Margin",
+            "value": "36.7%",
+            "change": "+500 bps YoY",
+            "positive": 1,
+            "valueNum": 36.7,
+            "yoyPct": null
+          }
+        ],
+        "fyPerformance": [
+          "Organisational EBITDA margin rose to 36.7% from 31.7%.",
+          "Centres under two years old earned an 11.8% EBITDA margin versus a 16.8% loss margin a year ago."
+        ],
+        "highlights": [
+          "Suraksha opened five centres during the quarter.",
+          "Tripura commissioning is expected in H2."
+        ],
+        "guidance": [
+          {
+            "metric": "FY27 Revenue Growth",
+            "value": "15–18%, retained"
+          }
+        ],
+        "asOf": "Nov 2026",
+        "whatChanged": "Suraksha crossed ₹100 Cr of quarterly income as newer centres became more profitable and the network entered Jharkhand.",
+        "risks": [
+          "Festive closures can affect Q3 testing volumes in the core markets.",
+          "The return on new sites depends on utilisation and the pace of cluster expansion."
+        ]
+      },
+      {
         "quarter": "Q1FY27",
         "hasNumericGuidance": true,
         "tone": "Strongly Bullish",
@@ -1420,8 +1480,8 @@
     {
       "quarter": "Q2FY27",
       "asOf": "Nov 2026",
-      "callsCovered": 5,
-      "overview": "Revenue grows across the five available calls, supported by patient volumes, wider networks and richer testing mix. Profit conversion is strongest at the established retail networks, while Krsnaa faces government receivables and project ramp-up costs. Higher growth outlooks coexist with investment needs, Thyrocare’s NHL impairment and revised expansion phasing at Vijaya.",
+      "callsCovered": 6,
+      "overview": "Patient volumes, network density and test mix supported growth. Suraksha crossed ₹100 Cr in quarterly income and newer centres became profitable at the EBITDA level. Expansion costs, government receivables and seasonal volume changes affect providers differently.",
       "trends": [
         {
           "text": "Network density, partner reach and new centers support access and volume growth.",
@@ -1506,6 +1566,12 @@
             "Krsnaa Diagnostics Ltd",
             "Metropolis Healthcare Ltd",
             "Thyrocare Technologies Ltd"
+          ]
+        },
+        {
+          "text": "Suraksha’s centres under two years old moved from a negative EBITDA margin to 11.8%.",
+          "companies": [
+            "Suraksha Diagnostic Ltd"
           ]
         }
       ]

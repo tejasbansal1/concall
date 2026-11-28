@@ -242,6 +242,46 @@
     ],
     "Pondy Oxides and Chemicals Ltd": [
       {
+        "quarter": "Q2FY27",
+        "hasNumericGuidance": true,
+        "tone": "Cautiously Optimistic",
+        "toneColor": "#D97706",
+        "metrics": [
+          {
+            "label": "Consolidated Revenue",
+            "value": "₹708.5 Cr",
+            "change": "+10.6% YoY",
+            "positive": 1,
+            "valueNum": 708.5,
+            "yoyPct": 10.6
+          }
+        ],
+        "fyPerformance": [
+          "Management reported H1 revenue of about ₹1,639 Cr, up 33% on the basis discussed on the call.",
+          "H1 copper revenue grew about 4.5 times."
+        ],
+        "highlights": [
+          "Value-added products accounted for 65% of lead-division revenue.",
+          "Management is targeting over 20,000 tonnes of copper volume in the next fiscal year."
+        ],
+        "guidance": [
+          {
+            "metric": "FY28 Copper Volume",
+            "value": "Above 20,000 tonnes targeted"
+          },
+          {
+            "metric": "2030 Roadmap",
+            "value": "Over 15% volume growth, more than 20% revenue and profit CAGR, and over 8% EBITDA margin"
+          }
+        ],
+        "asOf": "Nov 2026",
+        "whatChanged": "Copper scaled rapidly and represented about 47% of H1 revenue, while lead sourcing disruptions and higher logistics costs pressured margins.",
+        "risks": [
+          "Lead feedstock availability and logistics costs can constrain production and margins.",
+          "Copper expansion depends on capacity start-up and securing raw material as volumes rise."
+        ]
+      },
+      {
         "quarter": "Q1FY27",
         "hasNumericGuidance": true,
         "tone": "Strongly Bullish",
@@ -1265,8 +1305,8 @@
     {
       "quarter": "Q2FY27",
       "asOf": "Nov 2026",
-      "callsCovered": 4,
-      "overview": "The four reviewed calls show growth and investment in more valuable recycling products, alongside persistent sourcing and execution constraints. Project delays at Jain and Tinna, and Ganesha’s fire-related outage, qualify the growth outlook.",
+      "callsCovered": 5,
+      "overview": "Higher-value recycling products and new processing capacity remain priorities. Pondy’s copper business accounted for about 47% of H1 revenue, while lead sourcing and logistics costs weighed on margins. Feedstock disruptions and project execution continue to affect results across companies.",
       "trends": [
         {
           "text": "Companies continued to add capacity and move toward more value-added processing, with new recycling lines and downstream products under construction, commissioning or ramp-up.",
@@ -1274,16 +1314,8 @@
             "Gravita India Ltd",
             "Jain Resources Ltd",
             "Tinna Rubber and Infrastructure Ltd",
-            "Ganesha Ecosphere Ltd"
-          ]
-        }
-      ],
-      "tailwinds": [
-        {
-          "text": "Management cited recycled-content mandates and customer demand as support for rPET, recovered materials and value-added recycling products.",
-          "companies": [
-            "Tinna Rubber and Infrastructure Ltd",
-            "Ganesha Ecosphere Ltd"
+            "Ganesha Ecosphere Ltd",
+            "Pondy Oxides and Chemicals Ltd"
           ]
         }
       ],
@@ -1293,13 +1325,6 @@
           "companies": [
             "Gravita India Ltd",
             "Jain Resources Ltd",
-            "Tinna Rubber and Infrastructure Ltd"
-          ]
-        },
-        {
-          "text": "Operational disruption also affected company-specific plants and projects, including Ganesha's fire-related outage and Tinna's delayed overseas expansion.",
-          "companies": [
-            "Ganesha Ecosphere Ltd",
             "Tinna Rubber and Infrastructure Ltd"
           ]
         }
@@ -1315,6 +1340,13 @@
         {
           "text": "Food-grade approvals and added rPET lines may support participation in the growing recycled PET market, subject to ramp-up and restoration timing.",
           "companies": [
+            "Ganesha Ecosphere Ltd"
+          ]
+        },
+        {
+          "text": "Management cited recycled-content mandates and customer demand as support for rPET, recovered materials and value-added recycling products.",
+          "companies": [
+            "Tinna Rubber and Infrastructure Ltd",
             "Ganesha Ecosphere Ltd"
           ]
         }
@@ -1335,6 +1367,13 @@
             "Tinna Rubber and Infrastructure Ltd",
             "Ganesha Ecosphere Ltd"
           ]
+        },
+        {
+          "text": "Operational disruption also affected company-specific plants and projects, including Ganesha's fire-related outage and Tinna's delayed overseas expansion.",
+          "companies": [
+            "Ganesha Ecosphere Ltd",
+            "Tinna Rubber and Infrastructure Ltd"
+          ]
         }
       ],
       "insights": [
@@ -1343,6 +1382,12 @@
           "companies": [
             "Gravita India Ltd",
             "Jain Resources Ltd"
+          ]
+        },
+        {
+          "text": "Pondy expects over 20,000 tonnes of copper volume in FY28 as capacity expands.",
+          "companies": [
+            "Pondy Oxides and Chemicals Ltd"
           ]
         }
       ]

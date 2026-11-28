@@ -1466,6 +1466,62 @@
     ],
     "Scoda Tubes Ltd": [
       {
+        "quarter": "Q2FY27",
+        "hasNumericGuidance": true,
+        "tone": "Cautious",
+        "toneColor": "#D97706",
+        "metrics": [
+          {
+            "label": "Revenue",
+            "value": "₹148.9 Cr",
+            "change": "+2.5% YoY",
+            "positive": 1,
+            "valueNum": 148.9,
+            "yoyPct": 2.5
+          },
+          {
+            "label": "EBITDA",
+            "value": "₹15.8 Cr",
+            "change": "-29.1% YoY",
+            "positive": -1,
+            "valueNum": 15.8,
+            "yoyPct": -29.1
+          },
+          {
+            "label": "EBITDA Margin",
+            "value": "10.6%",
+            "change": "−479 bps YoY",
+            "positive": -1,
+            "valueNum": 10.6,
+            "yoyPct": null
+          }
+        ],
+        "fyPerformance": [
+          "H1 revenue grew 12.6% to ₹273.3 Cr and H1 EBITDA margin was 11.6%.",
+          "Q2 domestic sales accounted for 63% of revenue, with exports making up 37%."
+        ],
+        "highlights": [
+          "The welded-tube plant is expected to start commercial operations in Q4 FY27.",
+          "H1 capex was approximately ₹40 Cr, mainly for equipment and the solar project."
+        ],
+        "guidance": [
+          {
+            "metric": "FY27 Revenue Growth",
+            "value": "20–25%, retained"
+          },
+          {
+            "metric": "Welded-tube Facility",
+            "value": "Commercial operations targeted in Q4 FY27"
+          }
+        ],
+        "asOf": "Nov 2026",
+        "whatChanged": "Scoda retained 20–25% FY27 revenue growth guidance but stopped giving a specific margin target as fuel and freight costs rose.",
+        "risks": [
+          "Higher power, fuel and freight costs are eroding margins.",
+          "The growth target depends on demand improving in H2 and the welded-tube facility commissioning on schedule."
+        ]
+      },
+      {
         "quarter": "Q4FY26",
         "hasNumericGuidance": true,
         "tone": "Bullish",
@@ -1771,8 +1827,8 @@
     {
       "quarter": "Q2FY27",
       "asOf": "Nov 2026",
-      "callsCovered": 8,
-      "overview": "Value-added products, exports and capacity ramp-up support operating growth across the eight reviewed calls. Profitability and forecasts remain mixed: freight and energy costs, steel-price movements and commissioning delays offset some of the volume gains, while APL and Hi-Tech qualify or lower parts of their volume outlook.",
+      "callsCovered": 9,
+      "overview": "Value-added products, exports and new capacity support growth, but energy, freight and commissioning costs limit margins. Scoda retained its revenue growth range while withholding a specific margin target. Several forecasts still depend on successful capacity ramp-ups in H2.",
       "trends": [
         {
           "text": "Companies continue to shift toward higher-value products and specialized industrial applications.",
@@ -1801,17 +1857,6 @@
           ]
         }
       ],
-      "tailwinds": [
-        {
-          "text": "Export demand and wider overseas customer reach support growth or order visibility.",
-          "companies": [
-            "Goodluck India Ltd",
-            "Hi-Tech Pipes Ltd",
-            "Ratnamani Metals & Tubes Ltd",
-            "Venus Pipes & Tubes Ltd"
-          ]
-        }
-      ],
       "headwinds": [
         {
           "text": "Freight, energy and geopolitical disruption affect shipment execution or unit profitability.",
@@ -1821,7 +1866,8 @@
             "Hi-Tech Pipes Ltd",
             "JTL Industries Ltd",
             "Ratnamani Metals & Tubes Ltd",
-            "Venus Pipes & Tubes Ltd"
+            "Venus Pipes & Tubes Ltd",
+            "Scoda Tubes Ltd"
           ]
         },
         {
@@ -1852,6 +1898,15 @@
           "companies": [
             "Ratnamani Metals & Tubes Ltd",
             "Sambhv Steel Tubes Ltd",
+            "Venus Pipes & Tubes Ltd"
+          ]
+        },
+        {
+          "text": "Export demand and wider overseas customer reach support growth or order visibility.",
+          "companies": [
+            "Goodluck India Ltd",
+            "Hi-Tech Pipes Ltd",
+            "Ratnamani Metals & Tubes Ltd",
             "Venus Pipes & Tubes Ltd"
           ]
         }
@@ -1904,6 +1959,12 @@
           "companies": [
             "Hariom Pipe Industries Ltd",
             "JTL Industries Ltd"
+          ]
+        },
+        {
+          "text": "Scoda expects its welded-tube facility to start commercial operations in Q4 FY27.",
+          "companies": [
+            "Scoda Tubes Ltd"
           ]
         }
       ]

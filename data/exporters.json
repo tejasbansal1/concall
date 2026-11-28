@@ -18,6 +18,62 @@
   "concall": {
     "Avanti Feeds Ltd": [
       {
+        "quarter": "Q2FY27",
+        "hasNumericGuidance": true,
+        "tone": "Cautious",
+        "toneColor": "#D97706",
+        "metrics": [
+          {
+            "label": "Gross Income",
+            "value": "₹1,803 Cr",
+            "change": "+8.69% YoY",
+            "positive": 1,
+            "valueNum": 1803,
+            "yoyPct": 8.69
+          },
+          {
+            "label": "PBT",
+            "value": "₹96 Cr",
+            "change": "-57.71% YoY",
+            "positive": -1,
+            "valueNum": 96,
+            "yoyPct": -57.71
+          },
+          {
+            "label": "Feed Sales",
+            "value": "1,52,888 MT",
+            "change": "vs 1,54,644 MT in Q2FY26",
+            "positive": -1,
+            "valueNum": 152888,
+            "yoyPct": null
+          }
+        ],
+        "fyPerformance": [
+          "H1 gross income rose 13.7% to ₹3,769 Cr while PBT declined 46.85%.",
+          "Feed division gross income rose with price increases but its Q2 PBT fell 52.22% to ₹86 Cr."
+        ],
+        "highlights": [
+          "H1 feed sales reached 3,46,739 MT.",
+          "Management lowered its full-year feed estimate to around 5,80,000 MT."
+        ],
+        "guidance": [
+          {
+            "metric": "FY27 Feed Sales",
+            "value": "Around 5,80,000 MT"
+          },
+          {
+            "metric": "FY27 Shrimp Exports",
+            "value": "Around 17,500 MT"
+          }
+        ],
+        "asOf": "Nov 2026",
+        "whatChanged": "Avanti cut its FY27 shrimp export estimate from about 19,000 MT to 17,500 MT as weather, disease and higher feed costs hit production.",
+        "risks": [
+          "Fish meal and other raw material costs are squeezing margins despite feed price increases.",
+          "Cyclones, flooding, disease and trade restrictions can reduce volumes or disrupt exports."
+        ]
+      },
+      {
         "quarter": "Q1FY27", "hasNumericGuidance": true, "tone": "Cautious", "toneColor": "#D97706",
         "metrics": [
           { "label": "Gross Income", "value": "₹1,966 Cr", "change": "+19% YoY", "positive": 1 },
@@ -1187,6 +1243,62 @@
     ],
     "Welspun Living Ltd": [
       {
+        "quarter": "Q2FY27",
+        "hasNumericGuidance": true,
+        "tone": "Bullish",
+        "toneColor": "#059669",
+        "metrics": [
+          {
+            "label": "Consolidated Total Income",
+            "value": "₹2,870 Cr",
+            "change": "+16.9% YoY",
+            "positive": 1,
+            "valueNum": 2870,
+            "yoyPct": 16.9
+          },
+          {
+            "label": "EBITDA Margin",
+            "value": "12.9%",
+            "change": "+600 bps YoY",
+            "positive": 1,
+            "valueNum": 12.9,
+            "yoyPct": null
+          },
+          {
+            "label": "ROCE",
+            "value": "12.7%",
+            "change": "Low-teens FY27 goal achieved",
+            "positive": 1,
+            "valueNum": 12.7,
+            "yoyPct": null
+          }
+        ],
+        "fyPerformance": [
+          "Home-textile exports grew 18.3%, and the US pillow business grew 2.4 times year on year.",
+          "The cash conversion cycle shortened from 82 days in March to 44 days in Q2."
+        ],
+        "highlights": [
+          "The Ohio and Nevada pillow facilities are operating.",
+          "Vapi resumed partial operations and was restoring capacity."
+        ],
+        "guidance": [
+          {
+            "metric": "FY27 Revenue Growth",
+            "value": "Double-digit, retained"
+          },
+          {
+            "metric": "FY27 EBITDA Margin",
+            "value": "Low teens, retained"
+          }
+        ],
+        "asOf": "Nov 2026",
+        "whatChanged": "Welspun moved into net cash and kept FY27 growth and margin guidance after double-digit Q2 growth despite the Vapi flood.",
+        "risks": [
+          "Full Vapi production recovery depends on the pace of repairs and recommissioning.",
+          "Tariffs and shifting retailer demand remain risks for textile exports."
+        ]
+      },
+      {
         "quarter": "Q1FY27", "hasNumericGuidance": true, "tone": "Bullish", "toneColor": "#059669",
         "metrics": [
           { "label": "Revenue", "value": "₹2,828 Cr", "change": "+23.5% YoY", "positive": 1 },
@@ -1293,8 +1405,8 @@
     {
       "quarter": "Q2FY27",
       "asOf": "Nov 2026",
-      "callsCovered": 6,
-      "overview": "Customer gains, product mix and wider market reach support growth across the six reviewed calls. Garware raised its margin outlook and Pearl accelerated a revenue milestone, while Gokaldas’s customer de-risking, Indo Count’s flood claim and uneven working capital qualify the outlook.",
+      "callsCovered": 8,
+      "overview": "Customer gains, product mix and wider market reach supported several exporters, but the outlook remains uneven. Welspun retained its outlook despite the Vapi flood, while Avanti cut expected shrimp export volumes as input costs, disease and weather affected production.",
       "trends": [
         {
           "text": "Companies described continuing demand or revenue growth through wallet-share gains, market-share gains, branded growth or higher-value product mix.",
@@ -1412,6 +1524,13 @@
           "companies": [
             "Garware Hi Tech Films Ltd",
             "Pearl Global Industries Ltd"
+          ]
+        },
+        {
+          "text": "Welspun retained its revenue and margin guidance while Avanti reduced its full-year shrimp export estimate to around 17,500 MT.",
+          "companies": [
+            "Welspun Living Ltd",
+            "Avanti Feeds Ltd"
           ]
         }
       ]

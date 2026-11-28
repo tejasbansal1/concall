@@ -546,6 +546,62 @@
     ],
     "Senco Gold Ltd": [
       {
+        "quarter": "Q2FY27",
+        "hasNumericGuidance": true,
+        "tone": "Cautiously Optimistic",
+        "toneColor": "#D97706",
+        "metrics": [
+          {
+            "label": "Revenue",
+            "value": "₹2,058.7 Cr",
+            "change": "+34% YoY",
+            "positive": 1,
+            "valueNum": 2058.7,
+            "yoyPct": 34
+          },
+          {
+            "label": "EBITDA",
+            "value": "₹90.2 Cr",
+            "change": "-15% YoY",
+            "positive": -1,
+            "valueNum": 90.2,
+            "yoyPct": -15
+          },
+          {
+            "label": "EBITDA Margin",
+            "value": "4.4%",
+            "change": "−260 bps YoY",
+            "positive": -1,
+            "valueNum": 4.4,
+            "yoyPct": null
+          }
+        ],
+        "fyPerformance": [
+          "Same-store sales grew 19% in value and H1 EBITDA margin was 7.6%.",
+          "Old-gold exchange crossed 51% of sales and carried a lower margin."
+        ],
+        "highlights": [
+          "Senco hedged roughly 40–50% in Q2 and intends to move toward 65–70% once gold prices stabilise.",
+          "Hedge gains were recorded under other income, affecting comparisons with operating EBITDA."
+        ],
+        "guidance": [
+          {
+            "metric": "FY27 EBITDA Margin",
+            "value": "7.5–7.8%, retained"
+          },
+          {
+            "metric": "Q3 and Q4 Revenue Growth",
+            "value": "At least 25% and 20% YoY, respectively"
+          }
+        ],
+        "asOf": "Nov 2026",
+        "whatChanged": "Q2 EBITDA margin fell to 4.4% as exchange sales, discounting and inventory costs rose, but Senco retained its 7.5–7.8% full-year margin guidance.",
+        "risks": [
+          "High gold prices reduce average purchase weight and encourage exchanges.",
+          "Discounting and inventory financing can keep operating margins under pressure."
+        ]
+      },
+      {
         "quarter": "Q1FY27", "hasNumericGuidance": true, "tone": "Bullish", "toneColor": "#059669",
         "metrics": [
           { "label": "Revenue Growth", "value": "67%", "change": "YoY", "positive": 1 },
@@ -660,6 +716,53 @@
     ],
     "D.P. Abhushan Ltd": [
       {
+        "quarter": "Q2FY27",
+        "hasNumericGuidance": false,
+        "tone": "Cautiously Optimistic",
+        "toneColor": "#D97706",
+        "metrics": [
+          {
+            "label": "Total Income",
+            "value": "₹761 Cr",
+            "change": "Q2FY27",
+            "positive": 0,
+            "valueNum": 761,
+            "yoyPct": null
+          },
+          {
+            "label": "EBITDA",
+            "value": "₹61 Cr",
+            "change": "Q2FY27",
+            "positive": 0,
+            "valueNum": 61,
+            "yoyPct": null
+          },
+          {
+            "label": "PAT",
+            "value": "~₹40 Cr",
+            "change": "Q2FY27",
+            "positive": 0,
+            "valueNum": 40,
+            "yoyPct": null
+          }
+        ],
+        "fyPerformance": [
+          "H1 total income rose 7% to about ₹1,615 Cr and EBITDA rose 18% to about ₹155 Cr.",
+          "H1 PAT margin improved to 6.45% from 5.82%."
+        ],
+        "highlights": [
+          "Festive sales reached about ₹815 Cr against ₹716 Cr in the comparable period.",
+          "The company had about ₹1,250 Cr of inventory at September-end, roughly 90% in gold jewellery."
+        ],
+        "outlook": "Management remained confident in its previously communicated growth plans, citing festive demand and new stores. It gave no fresh FY27 revenue figure on the call.",
+        "asOf": "Nov 2026",
+        "whatChanged": "The festive calendar shifted sales into Q3. The comparable 29-day festive period grew 13.8%, while Q2 total income slowed to ₹761 Cr.",
+        "risks": [
+          "Store expansion requires substantial inventory and borrowings.",
+          "Gold price volatility encourages customers to exchange old gold and can defer fresh purchases."
+        ]
+      },
+      {
         "quarter": "Q1FY27", "hasNumericGuidance": true, "tone": "Strongly Bullish", "toneColor": "#059669",
         "metrics": [
           { "label": "Revenue", "value": "₹853.6 Cr", "change": "+58% YoY", "positive": 1 },
@@ -773,8 +876,8 @@
     {
       "quarter": "Q2FY27",
       "asOf": "Nov 2026",
-      "callsCovered": 3,
-      "overview": "Demand remains constructive across the three available calls, with festive timing and product mix shaping quarterly comparisons. Reported profits include customs-duty or inventory effects at some retailers, so underlying margins need separate assessment. Store rollout and buyer growth remain priorities while high gold prices and competition affect affordability and profitability.",
+      "callsCovered": 5,
+      "overview": "Festive timing and high gold prices affected sales mix and quarterly comparisons. At Senco, discounts, exchange sales and inventory costs pressured operating margins. At D.P. Abhushan, part of festive trade moved into Q3. Store expansion, funding and the extent of gold-price protection differ across retailers.",
       "trends": [
         {
           "text": "Retailers emphasize product mix, studded jewellery and affordable designs to support customer demand.",
@@ -863,6 +966,13 @@
           "text": "PNG’s year-end goal remains approximately 103 stores; the Q2 count of 80 indicates about 23 still to open.",
           "companies": [
             "P N Gadgil Jewellers Ltd"
+          ]
+        },
+        {
+          "text": "Senco hedged roughly 40–50% in Q2, while D.P. Abhushan discussed its funding tools and gave no overall hedge ratio.",
+          "companies": [
+            "Senco Gold Ltd",
+            "D.P. Abhushan Ltd"
           ]
         }
       ]

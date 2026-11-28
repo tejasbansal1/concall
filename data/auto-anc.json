@@ -25,6 +25,53 @@
   "concall": {
     "Sharda Motor Industries Ltd": [
       {
+        "quarter": "Q2FY27",
+        "hasNumericGuidance": false,
+        "tone": "Constructive",
+        "toneColor": "#D97706",
+        "metrics": [
+          {
+            "label": "Revenue",
+            "value": "₹1,211.2 Cr",
+            "change": "+54% YoY",
+            "positive": 1,
+            "valueNum": 1211.2,
+            "yoyPct": 54
+          },
+          {
+            "label": "EBITDA",
+            "value": "₹125.7 Cr",
+            "change": "+24% YoY",
+            "positive": 1,
+            "valueNum": 125.7,
+            "yoyPct": 24
+          },
+          {
+            "label": "PAT",
+            "value": "₹99.4 Cr",
+            "change": "Q2FY27",
+            "positive": 0,
+            "valueNum": 99.4,
+            "yoyPct": null
+          }
+        ],
+        "fyPerformance": [
+          "Q2 EBITDA margin was 10.4%.",
+          "Demand and programme ramp-ups supported revenue, with new orders in lightweighting, premium two-wheelers and exports."
+        ],
+        "highlights": [
+          "The Chakan-3 lightweighting facility is ramping in step with customer schedules.",
+          "A new export award has about US$3.9 Mn in annual value and is planned to start production in Q4 FY28."
+        ],
+        "outlook": "Management kept a stable H2 demand outlook. It expects lightweighting, temperature-controlled tubes and North American programmes to contribute as customers ramp production.",
+        "asOf": "Nov 2026",
+        "whatChanged": "Revenue growth accelerated to 54% from 34% in Q1, but EBITDA grew 24% as the mix changed and new programmes ramped.",
+        "risks": [
+          "A strong prior-year festive quarter makes Q3 industry comparisons tougher.",
+          "The quarterly contribution from programme wins depends on customer production schedules."
+        ]
+      },
+      {
         "quarter": "Q1FY27",
         "hasNumericGuidance": true,
         "tone": "Cautiously Optimistic",
@@ -1059,6 +1106,62 @@
       }
     ],
     "Belrise Industries Ltd": [
+      {
+        "quarter": "Q2FY27",
+        "hasNumericGuidance": true,
+        "tone": "Bullish",
+        "toneColor": "#059669",
+        "metrics": [
+          {
+            "label": "Revenue",
+            "value": "₹2,746.4 Cr",
+            "change": "+17% YoY",
+            "positive": 1,
+            "valueNum": 2746.4,
+            "yoyPct": 17
+          },
+          {
+            "label": "EBITDA",
+            "value": "₹330.6 Cr",
+            "change": "+12% YoY",
+            "positive": 1,
+            "valueNum": 330.6,
+            "yoyPct": 12
+          },
+          {
+            "label": "Adjusted PAT",
+            "value": "₹166.3 Cr",
+            "change": "+25% YoY",
+            "positive": 1,
+            "valueNum": 166.3,
+            "yoyPct": 25
+          }
+        ],
+        "fyPerformance": [
+          "Manufacturing revenue was ₹2,344.1 Cr and manufacturing EBITDA reached ₹317 Cr.",
+          "Group EBITDA margin was 12% and manufacturing margin was 13.5%."
+        ],
+        "highlights": [
+          "The company expects the complete three-wheeler facility to ramp from Q1 FY28.",
+          "H1 manufacturing revenue grew 23%, faster than overall revenue growth of 15%."
+        ],
+        "guidance": [
+          {
+            "metric": "FY27 Revenue Growth",
+            "value": "Mid-teens with stable EBITDA margins"
+          },
+          {
+            "metric": "Three-wheeler Facility",
+            "value": "₹100–120 Cr annual revenue at peak capacity"
+          }
+        ],
+        "asOf": "Nov 2026",
+        "whatChanged": "Belrise retained mid-teens growth guidance after manufacturing revenue accelerated to 26% year on year.",
+        "risks": [
+          "Commodity prices and initial costs of new plants can pressure margins.",
+          "Aerospace and new platforms require customer approvals, commissioning and production ramp-up."
+        ]
+      },
       {
         "quarter": "Q1FY27",
         "hasNumericGuidance": true,
@@ -2121,6 +2224,54 @@
     ],
     "Sandhar Technologies Ltd": [
       {
+        "quarter": "Q2FY27",
+        "hasNumericGuidance": true,
+        "tone": "Constructive",
+        "toneColor": "#D97706",
+        "metrics": [
+          {
+            "label": "Revenue",
+            "value": "₹1,618 Cr",
+            "change": "+27.4% YoY",
+            "positive": 1,
+            "valueNum": 1618,
+            "yoyPct": 27.4
+          },
+          {
+            "label": "EBITDA",
+            "value": "₹143 Cr",
+            "change": "+18% YoY",
+            "positive": 1,
+            "valueNum": 143,
+            "yoyPct": 18
+          }
+        ],
+        "fyPerformance": [
+          "H1 revenue grew 27% to nearly ₹3,000 Cr and H1 EBITDA rose 24% to ₹261 Cr.",
+          "H1 EBITDA margin was 8.64%."
+        ],
+        "highlights": [
+          "New sheet-metal and castings business contributed to growth.",
+          "Management expects retrospective customer price increases to support H2 margins."
+        ],
+        "guidance": [
+          {
+            "metric": "FY27 Operational EBITDA Margin",
+            "value": "Above 9%"
+          },
+          {
+            "metric": "EBITDA Margin Improvement",
+            "value": "About 50 bps YoY, reaffirmed"
+          }
+        ],
+        "asOf": "Nov 2026",
+        "whatChanged": "Sandhar reported record quarterly revenue and retained its operating margin target above 9%, although integration and delayed customer price revisions weighed on the first half.",
+        "risks": [
+          "Dependence on customer price resets can delay recovery of higher input costs.",
+          "The transferred Sundaram-Clayton operations remained loss-making at the pre-tax level in H1."
+        ]
+      },
+      {
         "quarter": "Q4FY26",
         "hasNumericGuidance": true,
         "tone": "Bullish",
@@ -2190,6 +2341,62 @@
       }
     ],
     "Fiem Industries Ltd": [
+      {
+        "quarter": "Q2FY27",
+        "hasNumericGuidance": true,
+        "tone": "Strongly Bullish",
+        "toneColor": "#059669",
+        "metrics": [
+          {
+            "label": "Sales",
+            "value": "₹931.78 Cr",
+            "change": "+31% YoY",
+            "positive": 1,
+            "valueNum": 931.78,
+            "yoyPct": 31
+          },
+          {
+            "label": "EBITDA",
+            "value": "₹131.07 Cr",
+            "change": "+32.25% YoY",
+            "positive": 1,
+            "valueNum": 131.07,
+            "yoyPct": 32.25
+          },
+          {
+            "label": "PAT",
+            "value": "₹84.17 Cr",
+            "change": "+31.97% YoY",
+            "positive": 1,
+            "valueNum": 84.17,
+            "yoyPct": 31.97
+          }
+        ],
+        "fyPerformance": [
+          "EBITDA margin rose to 14.07% from 13.93%.",
+          "H1 EBITDA grew 26.1% and PAT grew 24.6%."
+        ],
+        "highlights": [
+          "Q2 capex was ₹49.73 Cr and H1 capex was ₹90.88 Cr.",
+          "Two-wheeler production and demand for lighting supported sales."
+        ],
+        "guidance": [
+          {
+            "metric": "FY27 Sales Growth",
+            "value": "Around 20% or above"
+          },
+          {
+            "metric": "FY27 EBITDA Margin",
+            "value": "Around 14%"
+          }
+        ],
+        "asOf": "Nov 2026",
+        "whatChanged": "Following 25.1% H1 growth, Fiem now expects FY27 sales growth of around 20% or more, versus its prior 15–20% range.",
+        "risks": [
+          "Lower gross margins and customer price resets can offset operating leverage.",
+          "New vehicle programmes depend on OEM schedules and production ramps."
+        ]
+      },
       {
         "quarter": "Q1FY27",
         "hasNumericGuidance": true,
@@ -2576,6 +2783,62 @@
     ],
     "Talbros Automotive Components Ltd": [
       {
+        "quarter": "Q2FY27",
+        "hasNumericGuidance": true,
+        "tone": "Bullish",
+        "toneColor": "#059669",
+        "metrics": [
+          {
+            "label": "Revenue",
+            "value": "₹267 Cr",
+            "change": "+23% YoY",
+            "positive": 1,
+            "valueNum": 267,
+            "yoyPct": 23
+          },
+          {
+            "label": "EBITDA",
+            "value": "₹47 Cr",
+            "change": "+33% YoY",
+            "positive": 1,
+            "valueNum": 47,
+            "yoyPct": 33
+          },
+          {
+            "label": "PAT",
+            "value": "₹33 Cr",
+            "change": "+43% YoY",
+            "positive": 1,
+            "valueNum": 33,
+            "yoyPct": 43
+          }
+        ],
+        "fyPerformance": [
+          "Q2 EBITDA margin improved 120 bps to 17.6%.",
+          "H1 revenue was ₹510 Cr, EBITDA ₹90 Cr and PAT ₹63 Cr."
+        ],
+        "highlights": [
+          "H1 capex reached about ₹41 Cr against a ₹103 Cr full-year plan.",
+          "Management is moving from order wins to delivery and capacity ramp-up."
+        ],
+        "guidance": [
+          {
+            "metric": "FY27 Organic Revenue Growth",
+            "value": "18–20%, retained"
+          },
+          {
+            "metric": "FY27 Capex",
+            "value": "₹103 Cr planned"
+          }
+        ],
+        "asOf": "Nov 2026",
+        "whatChanged": "Q2 sales accelerated to 23% growth and H1 growth reached 19%, keeping Talbros within its FY27 organic growth target.",
+        "risks": [
+          "New orders depend on vehicle launches and customer production schedules.",
+          "Expansion and rising exports make execution and quality compliance more important."
+        ]
+      },
+      {
         "quarter": "Q1FY27",
         "hasNumericGuidance": true,
         "tone": "Bullish",
@@ -2960,8 +3223,8 @@
     {
       "quarter": "Q2FY27",
       "asOf": "Nov 2026",
-      "callsCovered": 10,
-      "overview": "Domestic demand, new products and richer vehicle content support strong growth across the ten available calls. Profit conversion varies as commodity inflation, wage increases and new-capacity costs weigh on some companies; SJS lowers its relative growth outlook even as it raises margin guidance. Several longer-term opportunities still depend on commissioning and customer ramp-up.",
+      "callsCovered": 15,
+      "overview": "Domestic vehicle demand, additional content and customer programmes supported growth. Fiem now expects around 20% or higher FY27 sales growth and Talbros retained its target. The benefits of new capacity depend on customer schedules, raw material prices and timely price revisions.",
       "trends": [
         {
           "text": "New products, customer programs and greater content per vehicle support growth beyond existing volumes.",
@@ -3076,6 +3339,13 @@
           "companies": [
             "Sansera Engineering Ltd",
             "NDR Auto Components Ltd"
+          ]
+        },
+        {
+          "text": "Fiem lifted its sales outlook to around 20% or more, while Talbros retained its 18–20% organic target.",
+          "companies": [
+            "Fiem Industries Ltd",
+            "Talbros Automotive Components Ltd"
           ]
         }
       ]
